@@ -16,5 +16,4 @@
           with:
             ssh-private-key: ${{ secrets.ssh_key }}
             directories: crates/zed
-            
-            
+            tag-filter: v*
